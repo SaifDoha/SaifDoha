@@ -13,7 +13,6 @@
 | [DevFolio](https://github.com/SaifDoha/DevFolio) | Créer son portfolio sans coder | Angular, TypeScript | [Essayer](https://saifdoha.github.io/DevFolio/) |
 | [E-Wallet](https://github.com/SaifDoha/E_wallet) | Portefeuille électronique de démonstration | JavaScript | [Essayer](https://saifdoha.github.io/E_wallet/) |
 | [Banc de poissons](https://github.com/SaifDoha/Banc-de-Poissons-GTK) | Simulation de poissons avec l'algorithme Boids | C, GTK 3 | |
-| [NEXORA](https://github.com/SaifDoha/E-Commerce) | Boutique en ligne avec panier, stock et promotions | ASP.NET Core, SQL Server | |
 | [Arbre rouge-noir](https://github.com/SaifDoha/benchmark-red-black-tree-vs-std-map) | Mon implémentation, mesurée face à `std::map` | C++ | |
 
 ## Sur le terrain
