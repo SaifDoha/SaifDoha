@@ -123,13 +123,13 @@ def entete():
     c += ligne("Software Engineer", 0, 208, 50, "tx", nom="kufam", graisse=700) + ligne("Développeuse full stack", 0, 260, 30, "ac", nom="kufam", graisse=700)
     for k, l in enumerate(("Élève ingénieure ILISI", "FST Mohammedia, Maroc")): c += ligne(l, B, 196 + k * 30, 22, "do")
     c += ligne("Stage dès avril 2027", B, 260, 22, "ac", graisse=700)
-    svg("entete", 840, 288, c, titre, marge=MARGE)
+    svg("accueil", 840, 288, c, titre, marge=MARGE)
     p = 420 / 23
     c = nom(["DOHA"], 23, p, 16) + nom(["SAIF"], 23, p, 16 + 8 * p, .5); y = 16 + 15 * p + 58
     c += ligne("Software Engineer", 0, y, 43, "tx", nom="kufam", graisse=700) + ligne("Développeuse full stack", 0, y + 42, 28, "ac", nom="kufam", graisse=700); y += 84
     for l in ("Élève ingénieure ILISI", "FST Mohammedia, Maroc"): c += ligne(l, 0, y, 22, "do"); y += 30
     c += ligne("Stage dès avril 2027", 0, y + 10, 22, "ac", graisse=700)
-    svg("entete-mobile", 420, y + 34, c, titre, marge=MARGE_T)
+    svg("accueil-mobile", 420, y + 34, c, titre, marge=MARGE_T)
 
 # Les portes mènent aux pages de Doha. « Projets » ouvre la liste de ses dépôts :
 # un nouveau projet y apparaît tout seul, il n'y a rien à redessiner.
