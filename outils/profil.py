@@ -133,17 +133,16 @@ def entete():
 
 # Les portes mènent aux pages de Doha. « Projets » ouvre la liste de ses dépôts :
 # un nouveau projet y apparaît tout seul, il n'y a rien à redessiner.
-PORTES = [("projets", "Projets", "Tous mes projets sur GitHub"), ("site", "Site", "Mon site"), ("linkedin", "LinkedIn", "Mon profil LinkedIn"), ("mail", "E-mail", "M’écrire à saifdoha71@gmail.com")]
+PORTES = [("projets", "Projets", "Tous mes projets sur GitHub"), ("site", "Site", "Mon site"), ("cv", "CV", "Mon CV"), ("linkedin", "LinkedIn", "Mon profil LinkedIn"), ("mail", "E-mail", "M’écrire à saifdoha71@gmail.com")]
 def portes():
-    """Une seule galerie, découpée en images pour que chaque porte soit un lien."""
-    q, qt = 840 / 74, 420 / 66                       # des portes de 10 carrés, réparties sur toute la largeur
-    n = len(PORTES)
+    """Une seule galerie, découpée en 5 images pour que chaque porte soit un lien."""
+    q, qt = 840 / 74, 420 / 66                       # 5 portes de 10 carrés, 4 vides de 6 (4 sur téléphone)
     for suffixe, m, mt in (("", 0, 0), ("-sombre", MARGE, MARGE_T)):
-        tr, trt = (840 + 2 * m) / n, (420 + 2 * mt) / n
+        tr, trt = (840 + 2 * m) / 5, (420 + 2 * mt) / 5
         for k, (cle, mot, dit) in enumerate(PORTES):
-            x = k * (840 - 10 * q) / (n - 1)
+            x = k * 16 * q
             svg(f"porte-{cle}{suffixe}", tr, 20 * q + 52, porte(x, 8, q, k) + ligne(mot, x + 5 * q, 20 * q + 28, 23, "tx", graisse=700, ancre="milieu"), dit, x0=k * tr - m)
-            x = k * (420 - 10 * qt) / (n - 1)
+            x = k * 14 * qt
             svg(f"porte-{cle}-mobile{suffixe}", trt, 20 * qt + 44, porte(x, 6, qt, k) + ligne(mot, x + 5 * qt, 20 * qt + 24, 17, "tx", graisse=700, ancre="milieu"), dit, x0=k * trt - mt)
 
 def titre(fichier, texte1):
