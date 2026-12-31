@@ -216,7 +216,7 @@ def icone(nom, x, y, pas):
 DOMAINES = [
     ("web", "Des applications web", "De l’écran à la base de données, en React, Angular ou PHP."),
     ("algo", "Des simulations et des algorithmes", "En C et en C++, écrits à la main puis mesurés."),
-    ("terrain", "Des outils pour le terrain", "Une application de suivi de dossiers, du besoin à la mise en service."),
+    ("terrain", "Des outils pour le terrain", "Un suivi de dossiers complet, du besoin à la mise en service."),
 ]
 def domaines():
     dit = " ".join(f"{a} : {b}" for _, a, b in DOMAINES)
