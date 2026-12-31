@@ -12,7 +12,7 @@
 | [MapAI](https://github.com/SaifDoha/MapAI) | 49 outils d'IA classés, comparés et recommandés | React, PHP, MySQL | [Essayer](https://saifdoha.github.io/MapAI/) |
 | [DevFolio](https://github.com/SaifDoha/DevFolio) | Créer son portfolio sans coder | Angular, TypeScript | [Essayer](https://saifdoha.github.io/DevFolio/) |
 | [E-Wallet](https://github.com/SaifDoha/E_wallet) | Virements, recharges et cartes, avec un argent fictif | JavaScript, puis [React](https://github.com/SaifDoha/e-wallet-react) | [Essayer](https://saifdoha.github.io/E_wallet/) |
-| [Banc de poissons](https://github.com/SaifDoha/Banc-de-Poissons-GTK) | Simulation de poissons avec l'algorithme Boids | C, GTK 3 | |
+| [Banc de poissons](https://github.com/SaifDoha/Banc-de-Poissons-GTK) | Simulation de poissons avec l'algorithme Boids | C, GTK 3, WebAssembly | [Essayer](https://saifdoha.github.io/Banc-de-Poissons-GTK/) |
 | [Arbre rouge-noir](https://github.com/SaifDoha/benchmark-red-black-tree-vs-std-map) | Mon implémentation, mesurée face à `std::map` | C++ | |
 
 ## Sur le terrain
