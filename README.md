@@ -1,30 +1,10 @@
-# Bonjour, je suis Doha Saif
-
-Étudiante ingénieure en logiciel (ILISI) à la FST Mohammedia, au Maroc. Je construis des applications web complètes, et j'aime aussi descendre au niveau des algorithmes et de la mémoire.
-
-**Je cherche un stage à partir d'avril 2027**, en développement web, logiciel ou intégration de systèmes.
-
-## Mes projets
-
-| Projet | En une phrase | Technologies | |
-| --- | --- | --- | --- |
-| [StudyBox](https://github.com/SaifDoha/Projet_Web_StudyBox) | Cours, notes, planning et révision au même endroit | React, NestJS, MySQL | [Essayer](https://saifdoha.github.io/Projet_Web_StudyBox/) |
-| [MapAI](https://github.com/SaifDoha/MapAI) | 49 outils d'IA classés, comparés et recommandés | React, PHP, MySQL | [Essayer](https://saifdoha.github.io/MapAI/) |
-| [DevFolio](https://github.com/SaifDoha/DevFolio) | Créer son portfolio sans coder | Angular, TypeScript | [Essayer](https://saifdoha.github.io/DevFolio/) |
-| [E-Wallet](https://github.com/SaifDoha/E_wallet) | Virements, recharges et cartes, avec un argent fictif | JavaScript | [Essayer](https://saifdoha.github.io/E_wallet/) |
-| [Banc de poissons](https://github.com/SaifDoha/Banc-de-Poissons-GTK) | Simulation de poissons avec l'algorithme Boids | C, GTK 3, WebAssembly | [Essayer](https://saifdoha.github.io/Banc-de-Poissons-GTK/) |
-| [Arbre rouge-noir](https://github.com/SaifDoha/benchmark-red-black-tree-vs-std-map) | Mon implémentation, mesurée face à `std::map` | C++ | |
-
-## Sur le terrain
-
-En août 2026, en stage à la Direction provinciale de l'agriculture de Benslimane, j'ai développé **AgriFlow**, l'application qui suit les demandes de subvention agricole et leurs délais (React, TypeScript, Node.js, MySQL). Le code est privé.
-
-## Ce que j'utilise
-
-- **Langages :** C, C++, Java, C#, PHP, JavaScript, TypeScript, SQL
-- **Web :** React, Angular, Node.js, NestJS, ASP.NET Core
-- **Outils :** Git, Linux, Bash, UML, Arduino, Proteus, LaTeX
-
-## Me contacter
-
-[saifdoha71@gmail.com](mailto:saifdoha71@gmail.com) ou [LinkedIn](https://www.linkedin.com/in/saif-doha-7069a1347)
+<p>
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="images/entete-mobile-sombre.svg"><source media="(max-width: 640px)" srcset="images/entete-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="images/entete-sombre.svg"><img src="images/entete.svg" width="100%" align="top" alt="Doha Saif. Je construis des logiciels utiles, et je vérifie qu’ils marchent. Étudiante ingénieure en logiciel (ILISI) à la FST Mohammedia, au Maroc. Stage dès avril 2027."></picture>
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="images/titre-presentation-mobile-sombre.svg"><source media="(max-width: 640px)" srcset="images/titre-presentation-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="images/titre-presentation-sombre.svg"><img src="images/titre-presentation.svg" width="100%" align="top" alt="En bref"></picture>
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="images/presentation-mobile-sombre.svg"><source media="(max-width: 640px)" srcset="images/presentation-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="images/presentation-sombre.svg"><img src="images/presentation.svg" width="100%" align="top" alt="Formation : Cycle ingénieur ILISI, FST Mohammedia. Logiciel et intégration des systèmes informatiques. Terrain : Stage en développement logiciel, août 2026, à la Direction provinciale de l’agriculture de Benslimane. Je code en : C, C++, Java, C#, PHP, JavaScript, TypeScript et SQL. J’utilise : React, Angular, Node.js, NestJS, ASP.NET Core, Linux et Git. Je parle : Arabe, français et anglais."></picture>
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="images/titre-projets-mobile-sombre.svg"><source media="(max-width: 640px)" srcset="images/titre-projets-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="images/titre-projets-sombre.svg"><img src="images/titre-projets.svg" width="100%" align="top" alt="Ce que je fais"></picture>
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="images/domaines-mobile-sombre.svg"><source media="(max-width: 640px)" srcset="images/domaines-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="images/domaines-sombre.svg"><img src="images/domaines.svg" width="100%" align="top" alt="Des applications web : De l’écran à la base de données, en React, Angular ou PHP. Des simulations et des algorithmes : En C et en C++, écrits à la main puis mesurés. Des outils pour le terrain : Une application de suivi de dossiers, du besoin à la mise en service."></picture>
+<a href="https://saifdoha.github.io/#projets"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="images/bouton-projets-mobile-sombre.svg"><source media="(max-width: 640px)" srcset="images/bouton-projets-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="images/bouton-projets-sombre.svg"><img src="images/bouton-projets.svg" width="100%" align="top" alt="Voir mes projets"></picture></a>
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="images/titre-portes-mobile-sombre.svg"><source media="(max-width: 640px)" srcset="images/titre-portes-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="images/titre-portes-sombre.svg"><img src="images/titre-portes.svg" width="100%" align="top" alt="Me trouver"></picture>
+<a href="https://github.com/SaifDoha?tab=repositories"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="images/porte-projets-mobile-sombre.svg"><source media="(max-width: 640px)" srcset="images/porte-projets-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="images/porte-projets-sombre.svg"><img src="images/porte-projets.svg" width="20%" align="top" alt="Tous mes projets sur GitHub"></picture></a><a href="https://saifdoha.github.io/"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="images/porte-site-mobile-sombre.svg"><source media="(max-width: 640px)" srcset="images/porte-site-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="images/porte-site-sombre.svg"><img src="images/porte-site.svg" width="20%" align="top" alt="Mon site"></picture></a><a href="https://saifdoha.github.io/CV_Doha_Saif.pdf"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="images/porte-cv-mobile-sombre.svg"><source media="(max-width: 640px)" srcset="images/porte-cv-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="images/porte-cv-sombre.svg"><img src="images/porte-cv.svg" width="20%" align="top" alt="Mon CV en PDF"></picture></a><a href="https://www.linkedin.com/in/saif-doha-7069a1347"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="images/porte-linkedin-mobile-sombre.svg"><source media="(max-width: 640px)" srcset="images/porte-linkedin-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="images/porte-linkedin-sombre.svg"><img src="images/porte-linkedin.svg" width="20%" align="top" alt="Mon profil LinkedIn"></picture></a><a href="mailto:saifdoha71@gmail.com"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="images/porte-mail-mobile-sombre.svg"><source media="(max-width: 640px)" srcset="images/porte-mail-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="images/porte-mail-sombre.svg"><img src="images/porte-mail.svg" width="20%" align="top" alt="M’écrire à saifdoha71@gmail.com"></picture></a>
+</p>
