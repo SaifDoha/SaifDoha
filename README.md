@@ -1,122 +1,31 @@
-# Doha Saif
+# Bonjour, je suis Doha Saif
 
-### Software Engineering Student | Full Stack Developer
+Étudiante ingénieure en logiciel (ILISI) à la FST Mohammedia, au Maroc. Je construis des applications web complètes, et j'aime aussi descendre au niveau des algorithmes et de la mémoire.
 
-Software Engineering student in the ILISI program at FSTM Mohammedia, passionate about software development, information systems, artificial intelligence, and embedded technologies.
+**Je cherche un stage à partir d'avril 2027**, en développement web, logiciel ou intégration de systèmes.
 
-I enjoy designing and developing applications that solve real-world problems while continuously improving my technical and analytical skills.
+## Mes projets
 
-## About Me
+| Projet | En une phrase | Technologies | |
+| --- | --- | --- | --- |
+| [StudyBox](https://github.com/SaifDoha/Projet_Web_StudyBox) | Cours, notes, planning et révision au même endroit | React, NestJS, MySQL | [Essayer](https://saifdoha.github.io/Projet_Web_StudyBox/) |
+| [MapAI](https://github.com/SaifDoha/MapAI) | 49 outils d'IA classés, comparés et recommandés | React, PHP, MySQL | [Essayer](https://saifdoha.github.io/MapAI/) |
+| [DevFolio](https://github.com/SaifDoha/DevFolio) | Créer son portfolio sans coder | Angular, TypeScript | [Essayer](https://saifdoha.github.io/DevFolio/) |
+| [E-Wallet](https://github.com/SaifDoha/E_wallet) | Portefeuille électronique de démonstration | JavaScript | [Essayer](https://saifdoha.github.io/E_wallet/) |
+| [Banc de poissons](https://github.com/SaifDoha/Banc-de-Poissons-GTK) | Simulation de poissons avec l'algorithme Boids | C, GTK 3 | |
+| [NEXORA](https://github.com/SaifDoha/E-Commerce) | Boutique en ligne avec panier, stock et promotions | ASP.NET Core, SQL Server | |
+| [Arbre rouge-noir](https://github.com/SaifDoha/benchmark-red-black-tree-vs-std-map) | Mon implémentation, mesurée face à `std::map` | C++ | |
 
-* Engineering student in Software Engineering and Information Systems (ILISI)
-* Interested in Full Stack Development, Software Architecture, Artificial Intelligence, and Embedded Systems
-* Strong interest in building scalable and user-oriented applications
-* Open to internships, collaborations, and innovative projects
+## Sur le terrain
 
-## Technical Skills
+En août 2026, en stage à la Direction provinciale de l'agriculture de Benslimane, j'ai développé **AgriFlow**, l'application qui suit les demandes de subvention agricole et leurs délais (React, TypeScript, Node.js, MySQL). Le code est privé.
 
-### Programming Languages
+## Ce que j'utilise
 
-* C
-* C++
-* Java
-* PHP
-* JavaScript
-* TypeScript
-* SQL
+- **Langages :** C, C++, Java, C#, PHP, JavaScript, TypeScript, SQL
+- **Web :** React, Angular, Node.js, NestJS, ASP.NET Core
+- **Outils :** Git, Linux, Bash, UML, Arduino, Proteus, LaTeX
 
-### Frontend Development
+## Me contacter
 
-* Angular
-* HTML5
-* CSS3
-* Responsive Design
-
-### Backend Development
-
-* PHP
-* Java
-* Node js
-
-### Databases
-
-* MySQL
-* SQL
-* Database Modeling (MCD / MLD)
-
-### Systems & Tools
-
-* Linux
-* Bash
-* Git
-* GitHub
-* VS Code
-* Arduino
-* Proteus
-* LaTeX
-
-
-## Projects
-
-### MapAI
-
-AI platform that centralizes LLMs and AI tools, allowing users to discover and access the most suitable tool through a unified interface.
-
-**Technologies:** Full Stack Development, AI Integration
-
-### StudyBox
-
-Student productivity platform combining course management, note-taking, planning, study sessions, and progress tracking.
-
-**Technologies:** Full Stack Development
-
-### DevFolio
-
-Portfolio platform for developers featuring project showcases, profile management, and responsive user interfaces.
-
-**Technologies:** Angular, TypeScript, HTML, CSS
-
-### E-Wallet
-
-Electronic wallet application with secure authentication, account management, transactions, and database integration.
-
-**Technologies:** Full Stack Development
-
-### Fish School Simulation
-
-Realistic simulation of fish-school behavior using the Boids algorithm with GTK graphical rendering and real-time event management.
-
-**Technologies:** C, GTK
-
-### GTK UI Engine
-
-Modular interface engine simplifying graphical user interface creation through custom XML/DOM configurations.
-
-**Technologies:** C, GTK
-
-### Robotics Project
-
-Mobile robot equipped with a robotic arm controlled by joystick, including articulation and motion management.
-
-**Technologies:** Arduino, Embedded Systems
-
----
-
-## Education
-
-**Engineering Degree – Software Engineering and Information Systems (ILISI)**
-Faculty of Sciences and Techniques of Mohammedia (FSTM)
-2025 – Present
-
-**DEUST MIP – Mathematics, Computer Science and Physics**
-Faculty of Sciences and Techniques of Mohammedia (FSTM)
-Graduated with Honors
-
----
-
-## Contact
-
-Email:[saifdoha71@gmail.com
-
-
-*"Building reliable software through continuous learning, problem-solving, and innovation."*
+[saifdoha71@gmail.com](mailto:saifdoha71@gmail.com) ou [LinkedIn](https://www.linkedin.com/in/saif-doha-7069a1347)
