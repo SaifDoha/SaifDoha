@@ -118,16 +118,16 @@ def svg(fichier, l, h, contenu, titre, x0=0.0, marge=0):
     (SORTIE / f"{fichier}.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x:.2f} 0 {l:.2f} {h:.0f}" role="img" aria-label="{titre}"><title>{titre}</title><style>{style}</style><rect x="{x - 1:.2f}" y="-1" width="{l + 2:.2f}" height="{h + 2:.0f}" fill="{FOND}"/>{contenu}</svg>', encoding="utf-8")
 
 def entete():
-    titre = "Doha Saif, étudiante ingénieure en logiciel, cherche un stage à partir d’avril 2027"
+    titre = "Doha Saif, Software Engineer. Développeuse full stack, élève ingénieure ILISI. Stage dès avril 2027"
     c = nom(["DOHA", "SAIF"], 53, PAS, 24)
-    for k, l in enumerate(("Je construis des logiciels", "utiles, et je vérifie", "qu’ils marchent.")): c += ligne(l, 0, 196 + k * 46, 38, "tx", nom="kufam", graisse=700)
-    for k, l in enumerate(("Étudiante ingénieure", "en logiciel (ILISI),", "FST Mohammedia, Maroc")): c += ligne(l, B, 184 + k * 28, 21, "do")
-    c += ligne("Stage dès avril 2027", B, 288, 21, "ac", graisse=700)
-    svg("entete", 840, 318, c, titre, marge=MARGE)
+    c += ligne("Software Engineer", 0, 208, 50, "tx", nom="kufam", graisse=700) + ligne("Développeuse full stack", 0, 260, 30, "ac", nom="kufam", graisse=700)
+    for k, l in enumerate(("Élève ingénieure ILISI", "FST Mohammedia, Maroc")): c += ligne(l, B, 196 + k * 30, 22, "do")
+    c += ligne("Stage dès avril 2027", B, 260, 22, "ac", graisse=700)
+    svg("entete", 840, 288, c, titre, marge=MARGE)
     p = 420 / 23
     c = nom(["DOHA"], 23, p, 16) + nom(["SAIF"], 23, p, 16 + 8 * p, .5); y = 16 + 15 * p + 58
-    for l in ("Je construis des", "logiciels utiles, et je", "vérifie qu’ils marchent."): c += ligne(l, 0, y, 34, "tx", nom="kufam", graisse=700); y += 42
-    for l in ("Étudiante ingénieure en logiciel", "(ILISI), FST Mohammedia, Maroc"): c += ligne(l, 0, y + 4, 22, "do"); y += 30
+    c += ligne("Software Engineer", 0, y, 43, "tx", nom="kufam", graisse=700) + ligne("Développeuse full stack", 0, y + 42, 28, "ac", nom="kufam", graisse=700); y += 84
+    for l in ("Élève ingénieure ILISI", "FST Mohammedia, Maroc"): c += ligne(l, 0, y, 22, "do"); y += 30
     c += ligne("Stage dès avril 2027", 0, y + 10, 22, "ac", graisse=700)
     svg("entete-mobile", 420, y + 34, c, titre, marge=MARGE_T)
 
