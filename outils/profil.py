@@ -166,33 +166,7 @@ def presentation():
         svg(f, l, y + 4, c, dit, marge=m)
 
 ICONES = {
-    "web": """
-............
-.llllllllll.
-.l........l.
-.l.cc.lll.l.
-.l.cc.....l.
-.l.....ll.l.
-.l.cccc...l.
-.l........l.
-.llllllllll.
-....pppp....
-...pppppp...
-............""",
-    "algo": """
-............
-......cc....
-c....cccc...
-cc..cccccc..
-cccccccc.cc.
-cc.cccccccc.
-c....ccccc..
-......cc....
-.ll.........
-lll..ll..ll.
-.ll.lll.lll.
-.....ll..ll.""",
-    "terrain": """
+    "agriflow": """
 ............
 ......ccc...
 .....cccc...
@@ -205,33 +179,100 @@ lll..ll..ll.
 pppppppppp..
 .pppppppp...
 ............""",
+    "qtruck": """
+............
+.cc.cc......
+.c...c......
+.cc.cc......
+..ccc.......
+...c........
+...c..llll..
+.lllllpplll.
+.lllllpplll.
+.llllllllll.
+..ll....ll..
+..ll....ll..""",
+    "studybox": """
+............
+.lllllllll..
+.l.......l..
+.l.c.ppp.l..
+.l.......l..
+.l.c.ppp.l..
+.l.......l..
+.l.c.ppp.l..
+.l.......l..
+.lllllllll..
+............
+............""",
+    "mapai": """
+............
+...lllll....
+..l.....l...
+.l..ccc..l..
+.l..ccc..l..
+.l..ccc..l..
+..l.....l...
+...lllll....
+.......lll..
+........lll.
+.........l..
+............""",
+    "poissons": """
+............
+......cc....
+c....cccc...
+cc..cccccc..
+cccccccc.cc.
+cc.cccccccc.
+c....ccccc..
+......cc....
+.ll.........
+lll..ll..ll.
+.ll.lll.lll.
+.....ll..ll.""",
+    "rfid": """
+............
+..........c.
+........ccc.
+......ccc...
+....ccc.....
+..ccc.......
+.llc...pppp.
+.ll....p..p.
+.ll....pppp.
+.ll.........
+llll........
+............""",
 }
 def icone(nom, x, y, pas):
     c, r = {"l": "tx", "c": "ac", "p": "se"}, pas * .82
     return "".join(f'<rect class="{c[p]}" x="{x + i * pas:.1f}" y="{y + j * pas:.1f}" width="{r:.1f}" height="{r:.1f}" rx="{pas * .14:.1f}"/>'
                    for j, l in enumerate(ICONES[nom].strip().split("\n")) for i, p in enumerate(l) if p != ".")
 
-DOMAINES = [
-    ("web", "Des applications web", "De l’écran à la base de données, en React, Angular ou PHP."),
-    ("algo", "Des simulations et des algorithmes", "En C et en C++, écrits à la main puis mesurés."),
-    ("terrain", "Des outils pour le terrain", "Un suivi de dossiers complet, du besoin à la mise en service."),
+# Du plus parlant au moins parlant. Le lien de chaque projet est dans le README.
+PROJETS = [
+    ("agriflow", "AgriFlow", "Le suivi des dossiers de subvention, créé en stage. Code privé."),
+    ("qtruck", "Q-Truck", "Un robot ESP32 avec une pince, piloté depuis un téléphone."),
+    ("studybox", "StudyBox", "Cours, notes, planning et quiz. React, NestJS et MySQL."),
+    ("mapai", "MapAI", "Trouver l’outil d’IA adapté à son besoin. React, PHP et MySQL."),
+    ("poissons", "Banc de poissons", "Une simulation en temps réel, écrite en C avec GTK."),
+    ("rfid", "Barrière RFID", "Une barrière de parking qui s’ouvre avec un badge. ESP32 et C++."),
 ]
-def domaines():
-    dit = " ".join(f"{a} : {b}" for _, a, b in DOMAINES)
-    for f, l, g, t, e, m in (("domaines", 840, 13 * PAS, 21, 1, MARGE), ("domaines-mobile", 420, 5 * 420 / 23, 22, .76, MARGE_T)):
-        c, y = "", 0
-        for cle, a, b in DOMAINES:
-            c += f'<path class="tr" d="M0 {y + .75}H{l}"/>' + icone(cle, 0, y + 14, PAS / 2 * e)
-            v = y + 44
-            for x in coupe(a, l - g, 25, nom="kufam", graisse=700): c += ligne(x, g, v, 25, "tx", nom="kufam", graisse=700); v += 31
-            v += 1
-            for x in coupe(b, l - g, t): c += ligne(x, g, v, t, "do"); v += 29
-            y = max(v - 29 + 26, y + 14 + 12 * PAS / 2 * e + 12)
-        svg(f, l, y + 4, c, dit, marge=m)
+def projets():
+    """Une image par projet, pour que chaque ligne soit un lien."""
+    for cle, a, b in PROJETS:
+        for suffixe, l, g, t, e, m in (("", 840, 8 * PAS, 21, 1, MARGE), ("-mobile", 420, 5 * 420 / 23, 21, .76, MARGE_T)):
+            c = f'<path class="tr" d="M0 .75H{l}"/>' + icone(cle, 0, 14, PAS / 2 * e)
+            c += ligne(a, g, 46, 25, "tx", nom="kufam", graisse=700); v = 78
+            for x in coupe(b, l - g - (50 if not suffixe else 0), t): c += ligne(x, g, v, t, "do"); v += 28
+            f = 3.8                                                  # la flèche : cette ligne est un lien
+            c += "".join(f'<rect class="ac" x="{l - 21 + i * f:.1f}" y="{30 + j * f:.1f}" width="3.2" height="3.2"/>' for i, j in [(0, 2), (1, 2), (2, 2), (3, 2), (4, 2), (2, 0), (3, 1), (3, 3), (2, 4)])
+            svg(f"projet-{cle}{suffixe}", l, max(v - 28 + 24, 14 + 12 * PAS / 2 * e + 12), c, f"{a} : {b}", marge=m)
 
 def bouton():
     """Un bouton juste à sa taille : la zone cliquable ne dépasse pas."""
-    mot, t, h = "Voir mes projets", 24, 64
+    mot, t, h = "Essayer les démos", 24, 64
     trace, w, *_ = texte(mot, 26, h / 2 + t * .34, t, graisse=700)
     L = round(w + 86)
     c = f'<rect fill="#9a431b" width="{L}" height="{h}" rx="6"/><path fill="#fff" d="{trace}"/>'
@@ -240,5 +281,5 @@ def bouton():
 
 if __name__ == "__main__":
     for f in SORTIE.glob("*.svg"): f.unlink()
-    entete(); titre("titre-presentation", "En bref"); presentation(); titre("titre-projets", "Ce que je fais"); domaines(); bouton(); titre("titre-portes", "Me trouver"); portes()
+    entete(); titre("titre-presentation", "En bref"); presentation(); titre("titre-projets", "Mes projets"); projets(); bouton(); titre("titre-portes", "Me trouver"); portes()
     print(sum(f.stat().st_size for f in SORTIE.glob("*.svg")) // 1024, "Ko en", len(list(SORTIE.glob("*.svg"))), "images")
