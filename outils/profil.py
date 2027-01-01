@@ -232,13 +232,13 @@ def domaines():
         svg(f, l, y + 4, c, dit, marge=m)
 
 def bouton():
-    """Un bouton plein : le texte tient toujours sur une ligne."""
-    mot = "Voir mes projets"
-    for f, l, t, h, m in (("bouton-projets", 840, 24, 64, MARGE), ("bouton-projets-mobile", 420, 25, 66, MARGE_T)):
-        w = texte(mot, 0, 0, t, graisse=700)[1]; L = w + 86
-        c = f'<rect class="ac" x="0" y="8" width="{L:.0f}" height="{h}" rx="6"/><path fill="#fff" d="{texte(mot, 26, 8 + h / 2 + t * .34, t, graisse=700)[0]}"/>'
-        c += "".join(f'<rect fill="#fff" x="{26 + w + 14 + i * 3.8:.1f}" y="{8 + h / 2 - 9 + j * 3.8:.1f}" width="3.2" height="3.2"/>' for i, j in [(0, 2), (1, 2), (2, 2), (3, 2), (4, 2), (2, 0), (3, 1), (3, 3), (2, 4)])
-        svg(f, l, h + 24, c, mot, marge=m)
+    """Un bouton juste à sa taille : la zone cliquable ne dépasse pas."""
+    mot, t, h = "Voir mes projets", 24, 64
+    trace, w, *_ = texte(mot, 26, h / 2 + t * .34, t, graisse=700)
+    L = round(w + 86)
+    c = f'<rect fill="#9a431b" width="{L}" height="{h}" rx="6"/><path fill="#fff" d="{trace}"/>'
+    c += "".join(f'<rect fill="#fff" x="{26 + w + 14 + i * 3.8:.1f}" y="{h / 2 - 9 + j * 3.8:.1f}" width="3.2" height="3.2"/>' for i, j in [(0, 2), (1, 2), (2, 2), (3, 2), (4, 2), (2, 0), (3, 1), (3, 3), (2, 4)])
+    (SORTIE / "voir-projets.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="{L}" height="{h}" viewBox="0 0 {L} {h}" role="img" aria-label="{mot}"><title>{mot}</title>{c}</svg>')
 
 if __name__ == "__main__":
     for f in SORTIE.glob("*.svg"): f.unlink()
