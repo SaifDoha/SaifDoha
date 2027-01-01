@@ -118,18 +118,16 @@ def svg(fichier, l, h, contenu, titre, x0=0.0, marge=0):
     (SORTIE / f"{fichier}.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x:.2f} 0 {l:.2f} {h:.0f}" role="img" aria-label="{titre}"><title>{titre}</title><style>{style}</style><rect x="{x - 1:.2f}" y="-1" width="{l + 2:.2f}" height="{h + 2:.0f}" fill="{FOND}"/>{contenu}</svg>', encoding="utf-8")
 
 def entete():
-    titre = "Doha Saif, Software Engineer. Développeuse full stack, élève ingénieure ILISI. Stage dès avril 2027"
+    titre = "Doha Saif, Software Engineer. Développeuse full stack, élève ingénieure ILISI."
     c = nom(["DOHA", "SAIF"], 53, PAS, 24)
     c += ligne("Software Engineer", 0, 208, 50, "tx", nom="kufam", graisse=700) + ligne("Développeuse full stack", 0, 260, 30, "ac", nom="kufam", graisse=700)
     for k, l in enumerate(("Élève ingénieure ILISI", "FST Mohammedia, Maroc")): c += ligne(l, B, 196 + k * 30, 22, "do")
-    c += ligne("Stage dès avril 2027", B, 260, 22, "ac", graisse=700)
     svg("accueil", 840, 288, c, titre, marge=MARGE)
     p = 420 / 23
     c = nom(["DOHA"], 23, p, 16) + nom(["SAIF"], 23, p, 16 + 8 * p, .5); y = 16 + 15 * p + 58
     c += ligne("Software Engineer", 0, y, 43, "tx", nom="kufam", graisse=700) + ligne("Développeuse full stack", 0, y + 42, 28, "ac", nom="kufam", graisse=700); y += 84
     for l in ("Élève ingénieure ILISI", "FST Mohammedia, Maroc"): c += ligne(l, 0, y, 22, "do"); y += 30
-    c += ligne("Stage dès avril 2027", 0, y + 10, 22, "ac", graisse=700)
-    svg("accueil-mobile", 420, y + 34, c, titre, marge=MARGE_T)
+    svg("accueil-mobile", 420, y + 4, c, titre, marge=MARGE_T)
 
 # Les portes mènent aux pages de Doha. « Projets » ouvre la liste de ses dépôts :
 # un nouveau projet y apparaît tout seul, il n'y a rien à redessiner.
