@@ -231,19 +231,6 @@ c....ccccc..
 lll..ll..ll.
 .ll.lll.lll.
 .....ll..ll.""",
-    "rfid": """
-............
-..........c.
-........ccc.
-......ccc...
-....ccc.....
-..ccc.......
-.llc...pppp.
-.ll....p..p.
-.ll....pppp.
-.ll.........
-llll........
-............""",
 }
 def icone(nom, x, y, pas):
     c, r = {"l": "tx", "c": "ac", "p": "se"}, pas * .82
@@ -257,7 +244,6 @@ PROJETS = [
     ("studybox", "StudyBox", "Cours, notes, planning et quiz. React, NestJS et MySQL."),
     ("mapai", "MapAI", "Trouver l’outil d’IA adapté à son besoin. React, PHP et MySQL."),
     ("poissons", "Banc de poissons", "Une simulation en temps réel, écrite en C avec GTK."),
-    ("rfid", "Barrière RFID", "Une barrière de parking qui s’ouvre avec un badge. ESP32 et C++."),
 ]
 def projets():
     """Une image par projet, pour que chaque ligne soit un lien."""
@@ -272,7 +258,7 @@ def projets():
 
 def bouton():
     """Un bouton juste à sa taille : la zone cliquable ne dépasse pas."""
-    mot, t, h = "Essayer les démos", 24, 64
+    mot, t, h = "Voir plus", 24, 64
     trace, w, *_ = texte(mot, 26, h / 2 + t * .34, t, graisse=700)
     L = round(w + 86)
     c = f'<rect fill="#9a431b" width="{L}" height="{h}" rx="6"/><path fill="#fff" d="{trace}"/>'
